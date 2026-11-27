@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Text Fixer Tool</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+</head>
+
+<body>
+<div class="container py-4">
+
+  <h1 style="background-color: orange;"   class="mb-1"> Text Fixer</h1>
+  <div class="card mb-4">
+    <div class="card-body">
+      <h3 class="card-title">Type check</h3>
+      <button class="btn btn-info" onclick="checkTypes()">Check Data Types</button>
+      <div id="typeResult" class="box p-2 mt-3 rounded">Click the button to check the types!</div>
+    </div>
+  </div>
+
+  <div class="card mb-4">
+    <div class="card-body">
+      <h3 class="card-title">Convert Data Types</h3>
+      <button class="btn btn-info" onclick="convertTypes()">Convert Values</button>
+      <div id="convertResult" class="box p-3 mt-3 rounded">Press the button to convert values!</div>
+    </div>
+  </div>
+
+  <!-- TOPIC 3: Search and Replace -->
+  <div class="card mb-4">
+    <div class="card-body">
+      <h3 class="card-title">Fix My Sentence</h3>
+      <p>Sentence: I like maths because maths is fun.</p>
+      <button class="btn btn-info" onclick="replaceText()">Replace Word</button>
+      <div id="replaceResult" class="box p-3 mt-3 rounded">Click the button to replace a word!</div>
+    </div>
+  </div>
+
+  <!-- TOPIC 4: try/catch -->
+  <div class="card mb-4">
+    <div class="card-body">
+      <h3 class="card-title">Error Catcher</h3>
+      <button class="btn btn-info" onclick="catchError()">Test Error Catcher</button>
+      <div id="errorResult" class="box p-3 mt-3 rounded">Click the button to test the error catcher!</div>
+    </div>
+
+    <div class="card mb-4">
+    <div class="card-body">
+      <h3 class="card-title">Error Fixed</h3>
+      <button class="btn btn-primary" onclick="fixError()">Test Error Fixer</button>
+      <div id="fixedResult" class="box p-3 mt-3 rounded">Click the button to test the error catcher!</div>
+    </div>
+
+  </div>
+<script src="script.js"></script>
+</div>
+</body>
+</html>
